@@ -1,5 +1,7 @@
 # vector-hybrid-search
 
+[![CI](https://github.com/mueezahmed455/vector-hybrid-search/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/vector-hybrid-search/actions/workflows/ci.yml)
+
 Minimal, pure-stdlib Python 3.10+ hybrid search engine combining **Okapi BM25**, exact **cosine similarity**, and **Reciprocal Rank Fusion (RRF)**, plus a companion PostgreSQL `tsvector` + `pgvector` HNSW SQL query.
 
 ## Scope Note
